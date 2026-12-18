@@ -1,9 +1,9 @@
 {
-  "version": "3.0.0",
-  "downloadUrl": "https://github.com/J2matlock/pulse-releases/releases/download/v3.0.0/PULSE.exe",
+  "version": "4.0.0",
+  "downloadUrl": "https://github.com/J2matlock/pulse-releases/releases/download/v4.0.0/PULSE.exe",
   "downloads": {
-    "win": "https://github.com/J2matlock/pulse-releases/releases/download/v3.0.0/PULSE.exe",
-    "linux": "https://github.com/J2matlock/pulse-releases/releases/download/v3.0.0/BaringaSoftPulse-3.0.0.AppImage"
+    "win": "https://github.com/J2matlock/pulse-releases/releases/download/v4.0.0/PULSE.exe",
+    "linux": "https://github.com/J2matlock/pulse-releases/releases/download/v4.0.0/BaringaSoftPulse-4.0.0.AppImage"
   },
-  "releaseNotes": "A letter made through a link now asks what it is about (\"Which unit is it about?\") instead of who it is for, and says so before filling in when nothing is linked. The terms of use and privacy policy links on the first screen work again, and three built-in components have security updates. Windows may ask you to confirm the first time (More info, then Run anyway)."
+  "releaseNotes": "- Upgrading from Pulse 3? Keep a backup made in Pulse 3. After Pulse 4 updates your sign-in, Pulse 3 may say your password is wrong. Use Pulse 4 on every computer that opens your new backups.\n- Pulse is free and open source under the GNU GPL v3 (GPL-3.0-only). All features work without an account.\n- Start with a blank list, import a spreadsheet or open a .pulse setup file. You can review a newer setup before applying it. Pulse backs up first, keeps your edits and lets you undo the update.\n- Press F1 to ask Pip for help offline. Follow the highlights to learn a task in your own workspace. Pip also understands any guides that came with your setup.\n- Switch between Table and Board, choose a theme including Bliss, or turn on Everyday mode in Settings → Words & features to hide setup tools.\n- See totals, counts and dates across linked lists. You can move records between board stages automatically when a deadline passes or a balance clears.\n- Build letters with tables and conditional lines. Save reports and export files for your bookkeeper to review, including QuickBooks Online formats.\n- Undo your last import. You can also undo deleting a contact, a category or one of your priority levels.\n- Pulse locks when your computer sleeps. Save an extra encrypted backup on a USB drive or in a synced folder and test it in Settings → Backup.\n- Direct Google Drive backup has ended. If you signed in through an older build, Pulse forgets the sign-in and tries to revoke it with Google. Copies already in Drive stay there.\n- Choose whether Pulse checks GitHub for updates in Settings → About. The check sends no workspace contents. Pulse no longer downloads spelling dictionaries on Windows or Linux."
 }
